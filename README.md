@@ -1,5 +1,5 @@
 <h1>Olá 👋, eu sou o Leonardo</h1>
-<h3>Analista de Desenvolvimento de Sistemas · Sinop/MT, Brasil</h3>
+<h3>Analista de Desenvolvimento de Sistemas · Brasil</h3>
 
 <p><em>Systems Developer from Brazil, building web, desktop and Android apps.</em></p>
 
