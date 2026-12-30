@@ -41,7 +41,4 @@
 
 ### 📊 Estatísticas do GitHub
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=killmanthur&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=killmanthur&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
-</p>
+<p> <img height="165" src="https://github-readme-stats-iota-kohl-68.vercel.app/api?username=killmanthur&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub" /> <img height="165" src="https://github-readme-stats-iota-kohl-68.vercel.app/api/top-langs/?username=killmanthur&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" /> </p>
